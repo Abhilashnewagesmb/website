@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050812;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.glow-button {
+  @apply relative px-8 py-3 font-semibold rounded-lg overflow-hidden transition-all duration-300;
+  background: linear-gradient(135deg, #a855f7 0%, #ff006e 100%);
+  box-shadow: 0 0 20px rgba(255, 0, 110, 0.4);
+}
+
+.glow-button:hover {
+  @apply scale-105;
+  box-shadow: 0 0 40px rgba(168, 85, 247, 0.8), 0 0 20px rgba(255, 0, 110, 0.6);
+}
+
+.glow-text {
+  @apply bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent;
+}
+
+.card-gradient {
+  @apply bg-gradient-to-br from-purple-950/40 to-slate-950/40 border border-pink-500/30 rounded-xl p-6;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-bold mb-12 text-center;
+}
+
+.floating-icon {
+  @apply animate-float;
+}
