@@ -8,7 +8,7 @@ import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <main className="bg-dark">
+    <main className="bg-gradient-dark">
       <Navbar />
       <Hero />
       <Services />
