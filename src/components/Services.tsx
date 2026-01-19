@@ -54,15 +54,9 @@ export default function Services() {
       features: ['Web Applications', 'Mobile Apps', 'Backend Systems', 'API Development'],
     },
     {
-      icon: '📊',
-      title: 'Data Analytics',
-      description: 'Transform raw data into actionable business intelligence.',
-      features: ['BI Dashboards', 'Data Warehousing', 'Real-time Analytics', 'Big Data'],
-    },
-    {
-      icon: '💡',
+      icon: '�',
       title: 'IT Consulting',
-      description: 'Strategic guidance to align technology with your business goals.',
+      description: 'Strategic guidance to align technology with your business goals and maximize ROI.',
       features: ['Digital Strategy', 'Tech Stack Selection', 'Architecture Design', 'Best Practices'],
     },
   ];

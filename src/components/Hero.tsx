@@ -1,6 +1,13 @@
 'use client';
 
+import Link from 'next/link';
+
 export default function Hero() {
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    element?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden pt-16 bg-gradient-dark">
       {/* Animated background elements */}
@@ -30,26 +37,32 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-          <button className="glow-button">
-            🚀 Start Your Journey
-          </button>
-          <button className="px-8 py-3 border-2 border-lime-400 text-lime-400 rounded-lg hover:bg-lime-400/10 hover:border-lime-400/80 transition-all duration-300 font-semibold">
-            📚 Learn More
+          <Link href="/contact" className="group">
+            <button className="glow-button group-hover:shadow-2xl transition-all duration-300">
+              🚀 Start Your Journey
+            </button>
+          </Link>
+          <button 
+            onClick={() => scrollToSection('services')}
+            className="px-8 py-3 border-2 border-lime-400 text-lime-400 rounded-lg hover:bg-lime-400/10 hover:border-lime-400/80 transition-all duration-300 font-semibold group relative"
+          >
+            <div className="absolute inset-0 bg-lime-400/0 group-hover:bg-lime-400/5 rounded-lg transition-colors"></div>
+            <span className="relative">📚 Explore Services</span>
           </button>
         </div>
 
         {/* Stats */}
         <div className="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
-          <div>
-            <div className="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent">500+</div>
+          <div className="group cursor-pointer">
+            <div className="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent group-hover:scale-110 transition-transform">500+</div>
             <div className="text-sm text-gray-400">Projects Delivered</div>
           </div>
-          <div>
-            <div className="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent">98%</div>
+          <div className="group cursor-pointer">
+            <div className="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent group-hover:scale-110 transition-transform">98%</div>
             <div className="text-sm text-gray-400">Client Satisfaction</div>
           </div>
-          <div>
-            <div className="text-3xl font-bold text-cyan-400">50+</div>
+          <div className="group cursor-pointer">
+            <div className="text-3xl font-bold text-cyan-400 group-hover:scale-110 transition-transform">50+</div>
             <div className="text-sm text-gray-400">Expert Team Members</div>
           </div>
         </div>
