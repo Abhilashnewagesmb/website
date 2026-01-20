@@ -12,12 +12,13 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Vibrant futuristic background with deep space theme */
+/* Premium dark gradient background */
 body {
-  background: linear-gradient(135deg, #0a0e1f 0%, #1a0a3e 25%, #0f1a2e 50%, #1a0a3e 75%, #050812 100%);
+  background: linear-gradient(180deg, #0f172a 0%, #1a1f35 30%, #2d1b4e 70%, #1a0f3e 100%);
   background-attachment: fixed;
   color: #ffffff;
   overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
 }
 
 body {
@@ -28,24 +29,23 @@ body {
 }
 
 .glow-button {
-  @apply relative px-8 py-3 font-semibold rounded-lg overflow-hidden transition-all duration-300;
-  background: linear-gradient(135deg, #00d9ff 0%, #00ff41 100%);
-  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4), 0 0 10px rgba(0, 255, 65, 0.2);
-  color: #0a0e1f;
-  font-weight: bold;
+  @apply relative px-8 py-3 font-bold rounded-xl overflow-hidden transition-all duration-300;
+  background: linear-gradient(135deg, #6d28d9 0%, #ec4899 100%);
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.3);
+  color: #ffffff;
 }
 
 .glow-button:hover {
   @apply scale-105;
-  box-shadow: 0 0 40px rgba(0, 217, 255, 0.8), 0 0 20px rgba(0, 255, 65, 0.6);
+  box-shadow: 0 8px 30px rgba(236, 72, 153, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.1);
 }
 
 .glow-text {
-  @apply bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent;
+  @apply bg-gradient-to-r from-pink-400 via-purple-400 to-emerald-400 bg-clip-text text-transparent;
 }
 
 .card-gradient {
-  @apply bg-gradient-to-br from-cyan-950/30 to-slate-950/40 border border-cyan-500/40 rounded-xl p-6 backdrop-blur-sm;
+  @apply bg-gradient-to-br from-slate-800/50 to-slate-900/30 border border-purple-500/30 rounded-2xl p-6 backdrop-blur-xl hover:border-pink-500/40 transition-all duration-300;
 }
 
 .section-title {

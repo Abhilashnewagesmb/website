@@ -49,7 +49,7 @@ export default function ChatWidget() {
       {/* Chat Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-gradient-to-r from-cyan-500 to-lime-500 text-white shadow-lg hover:shadow-xl hover:shadow-cyan-500/50 hover:scale-110 transition-all duration-300 z-40 flex items-center justify-center text-2xl font-bold"
+        className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-lg hover:shadow-xl hover:shadow-purple-500/50 hover:scale-110 transition-all duration-300 z-40 flex items-center justify-center text-2xl font-bold"
         title="Chat with us"
       >
         💬
@@ -57,13 +57,13 @@ export default function ChatWidget() {
 
       {/* Chat Widget */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 w-96 max-w-[calc(100vw-2rem)] bg-slate-900/95 backdrop-blur-lg border border-cyan-500/40 rounded-xl shadow-2xl overflow-hidden z-40 animate-in fade-in slide-in-from-bottom-4">
+        <div className="fixed bottom-24 right-6 w-96 max-w-[calc(100vw-2rem)] bg-slate-900/95 backdrop-blur-lg border border-purple-500/40 rounded-xl shadow-2xl overflow-hidden z-40 animate-in fade-in slide-in-from-bottom-4">
           {/* Header */}
-          <div className="bg-gradient-to-r from-cyan-500 to-lime-500 p-4 flex justify-between items-center">
-            <h3 className="text-slate-900 font-bold">Chat with Nexvora</h3>
+          <div className="bg-gradient-to-r from-purple-600 to-pink-600 p-4 flex justify-between items-center">
+            <h3 className="text-white font-bold">Chat with Nexvora</h3>
             <button
               onClick={() => setIsOpen(false)}
-              className="text-slate-900 hover:opacity-80 text-xl font-bold"
+              className="text-white hover:opacity-80 text-xl font-bold"
             >
               ✕
             </button>
@@ -74,13 +74,13 @@ export default function ChatWidget() {
             {isSubmitted ? (
               <div className="text-center py-8">
                 <div className="text-4xl mb-3">✅</div>
-                <h4 className="text-lg font-bold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent mb-2">Thank You!</h4>
+                <h4 className="text-lg font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">Thank You!</h4>
                 <p className="text-gray-300">We'll get back to you soon.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <label className="block text-sm font-semibold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent mb-2">
+                  <label className="block text-sm font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
                     Your Name
                   </label>
                   <input
@@ -90,12 +90,12 @@ export default function ChatWidget() {
                     onChange={handleChange}
                     placeholder="John Doe"
                     required
-                    className="w-full px-4 py-2 bg-cyan-950/40 border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/60 transition-colors"
+                    className="w-full px-4 py-2 bg-purple-950/40 border border-purple-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-purple-500/60 transition-colors"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent mb-2">
+                  <label className="block text-sm font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
                     Email
                   </label>
                   <input
@@ -105,12 +105,12 @@ export default function ChatWidget() {
                     onChange={handleChange}
                     placeholder="john@example.com"
                     required
-                    className="w-full px-4 py-2 bg-cyan-950/40 border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/60 transition-colors"
+                    className="w-full px-4 py-2 bg-purple-950/40 border border-purple-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-purple-500/60 transition-colors"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm font-semibold bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent mb-2">
+                  <label className="block text-sm font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
                     Message
                   </label>
                   <textarea
@@ -120,14 +120,14 @@ export default function ChatWidget() {
                     placeholder="Tell us about your project..."
                     required
                     rows={4}
-                    className="w-full px-4 py-2 bg-cyan-950/40 border border-cyan-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/60 transition-colors resize-none"
+                    className="w-full px-4 py-2 bg-purple-950/40 border border-purple-500/30 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-purple-500/60 transition-colors resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-gradient-to-r from-cyan-500 to-lime-500 text-slate-900 font-bold py-2 rounded-lg hover:shadow-lg hover:shadow-cyan-500/50 transition-all duration-300 disabled:opacity-50"
+                  className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold py-2 rounded-lg hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300 disabled:opacity-50"
                 >
                   {isLoading ? 'Sending...' : '✨ Send Message'}
                 </button>
@@ -136,7 +136,7 @@ export default function ChatWidget() {
           </div>
 
           {/* Footer */}
-          <div className="bg-cyan-950/20 px-6 py-3 border-t border-cyan-500/20">
+          <div className="bg-purple-950/20 px-6 py-3 border-t border-purple-500/20">
             <p className="text-xs text-gray-400 text-center">
               We typically respond within 2 hours
             </p>

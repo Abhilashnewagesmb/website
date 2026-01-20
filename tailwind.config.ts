@@ -9,15 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: "#00d9ff",
-        secondary: "#0a0e1f",
-        accent: "#00ff41",
-        dark: "#050812",
-        neon: "#6f00ff",
+        primary: "#6d28d9",
+        secondary: "#1e293b",
+        accent: "#ec4899",
+        dark: "#0f172a",
+        neon: "#10b981",
       },
       backgroundImage: {
-        "gradient-dark": "linear-gradient(135deg, #0a0e1f 0%, #1a0a3e 25%, #0f1a2e 50%, #1a0a3e 75%, #050812 100%)",
-        "gradient-accent": "linear-gradient(135deg, #00d9ff 0%, #00ff41 100%)",
+        "gradient-dark": "linear-gradient(180deg, #0f172a 0%, #1a1f35 30%, #2d1b4e 70%, #1a0f3e 100%)",
+        "gradient-accent": "linear-gradient(135deg, #6d28d9 0%, #ec4899 50%, #10b981 100%)",
       },
       animation: {
         "float": "float 3s ease-in-out infinite",

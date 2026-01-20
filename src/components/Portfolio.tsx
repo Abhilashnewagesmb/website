@@ -12,28 +12,37 @@ interface ProjectProps {
 
 function ProjectCard({ title, category, description, image, tags }: ProjectProps) {
   return (
-    <div className="card-gradient group overflow-hidden hover:border-cyan-400/70 transition-all duration-300">
-      {/* Image */}
-      <div className="w-full h-48 bg-gradient-to-br from-cyan-600/20 to-lime-600/20 rounded-lg mb-4 overflow-hidden group-hover:from-cyan-600/40 group-hover:to-lime-600/40 transition-all">
-        <Image 
-          src={image}
-          alt={title}
-          width={400}
-          height={200}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-        />
-      </div>
+    <div className="group relative h-full">
+      {/* Glow Effect */}
+      <div className="absolute -inset-1 bg-gradient-to-r from-purple-600 to-emerald-600 rounded-lg blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
 
-      <div className="text-sm bg-gradient-to-r from-cyan-400 to-lime-400 bg-clip-text text-transparent font-semibold mb-2">{category}</div>
-      <h3 className="text-xl font-bold mb-2">{title}</h3>
-      <p className="text-gray-400 mb-4 text-sm">{description}</p>
+      {/* Card */}
+      <div className="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-lg overflow-hidden border border-purple-500/20 group-hover:border-purple-500/50 transition-all duration-300 h-full flex flex-col">
+        {/* Image */}
+        <div className="w-full h-48 bg-gradient-to-br from-purple-600/20 to-pink-600/20 overflow-hidden group-hover:from-purple-600/40 group-hover:to-pink-600/40 transition-all">
+          <Image 
+            src={image}
+            alt={title}
+            width={400}
+            height={200}
+            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+          />
+        </div>
 
-      <div className="flex flex-wrap gap-2">
-        {tags.map((tag, idx) => (
-          <span key={idx} className="px-2 py-1 bg-purple-500/20 border border-purple-500/30 rounded text-xs text-purple-300">
-            {tag}
-          </span>
-        ))}
+        {/* Content */}
+        <div className="flex-1 p-6 flex flex-col">
+          <div className="text-sm bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent font-semibold mb-2">{category}</div>
+          <h3 className="text-xl font-bold mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-purple-400 group-hover:to-pink-400 group-hover:bg-clip-text transition-all">{title}</h3>
+          <p className="text-gray-400 mb-4 text-sm flex-1">{description}</p>
+
+          <div className="flex flex-wrap gap-2">
+            {tags.map((tag, idx) => (
+              <span key={idx} className="px-2 py-1 bg-purple-500/20 border border-purple-500/30 rounded text-xs text-purple-300 hover:border-purple-500/50 transition-colors">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -88,7 +97,12 @@ export default function Portfolio() {
   return (
     <section id="portfolio" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="section-title glow-text">Our Portfolio</h2>
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">
+            <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">Showcase of Excellence</span>
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">Explore our most impactful projects and transformations</p>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, idx) => (
@@ -97,7 +111,7 @@ export default function Portfolio() {
         </div>
 
         <div className="text-center mt-12">
-          <button className="glow-button">View All Projects</button>
+          <button className="glow-button text-white px-8 py-4 text-lg font-semibold">View All Projects</button>
         </div>
       </div>
     </section>
